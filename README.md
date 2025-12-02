@@ -45,21 +45,10 @@ No deep kernel or system-admin knowledge is required.
 
 ## 3. Getting the project ready
 
-1. Copy / download this repository into your Linux environment.
-   For example, if you downloaded a zip file:
+1. Clone the repo from git url.
 
    ```bash
-   cd ~
-   unzip linux-cli-training.zip
-   cd linux-cli-training
-   ```
-
-   Or if you cloned from Git:
-
-   ```bash
-   cd ~
-   git clone <your-repo-url> linux-cli-training
-   cd linux-cli-training
+   git clone https://github.com/20161609/linux-cli-training-kit.git
    ```
 
 2. Check that Python is available:
